@@ -1,0 +1,21 @@
+# CMake / Qt build output
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Qt Creator local settings
+*.user
+*.user.*
+*.autosave
+.qtc_clangd/
+CMakeUserPresets.json
+
+# OS files
+.DS_Store
+Thumbs.db
